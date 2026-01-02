@@ -122,5 +122,14 @@ Based on: Sentiment trajectory, star power, genre timing, and Animal baseline pe
 
 ---
 
+## License
+
+MIT License - Copyright (c) 2026 Prudhvi Krovvidi
+
+See [LICENSE](LICENSE) file for details.
+
+---
+
 **Last Updated:** January 2, 2026
 **Version:** 1.0 (Director Meeting Edition)
+**Author:** Prudhvi Krovvidi
